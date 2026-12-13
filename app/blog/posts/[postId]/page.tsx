@@ -1,4 +1,5 @@
 import { Tabs } from './Tabs';
+export const instant = false;
 
 export default async function page({
   params,
