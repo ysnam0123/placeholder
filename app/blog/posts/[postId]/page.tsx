@@ -1,4 +1,5 @@
 import { Tabs } from './Tabs';
+import PostInfoCard from '@/app/components/blog/PostInfoCard';
 export const instant = false;
 
 export default async function page({
@@ -10,6 +11,7 @@ export default async function page({
 }) {
   const { postId } = await params;
   const { tab } = await searchParams;
+
   const currentTab = tab ?? 'info';
   return (
     <>
@@ -17,6 +19,8 @@ export default async function page({
         <h1>Post {postId} </h1>
         <h2>tab: {currentTab}</h2>
         <Tabs />
+
+        <PostInfoCard />
       </div>
     </>
   );
